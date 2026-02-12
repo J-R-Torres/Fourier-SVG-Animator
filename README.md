@@ -1,5 +1,3 @@
-![Fourier SVG Animator](examples/example.gif)
-
 # Fourier-SVG-Animator
 
 Generate animated GIFs that progressively reconstruct SVG shapes using truncated Fourier series.  
@@ -25,3 +23,9 @@ Output: Animated GIF showing progressive Fourier reconstruction
 Place example SVGs in the `examples/` folder or change configuration to your working folder.
 
 Python 3.9+ recommended.
+
+## Output example
+
+<img src="examples/example.gif" width="60%">
+
+
