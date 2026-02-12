@@ -1,3 +1,5 @@
+![Fourier SVG Animation](exmaples/example.gif)
+
 # Fourier-SVG-Animator
 
 Generate animated GIFs that progressively reconstruct SVG shapes using truncated Fourier series.  
