@@ -1,4 +1,4 @@
-![Fourier SVG Animator](exmaples/example.gif)
+![Fourier SVG Animator](examples/example.gif)
 
 # Fourier-SVG-Animator
 
